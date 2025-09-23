@@ -1,0 +1,54 @@
+[
+    {
+        "id":1,
+        "name":"Print H2.OD Shorts W's",
+        "description":"shorts",
+        "price":"95'400₮"
+    },
+    {
+        "id":2,
+        "name":"Heart dangle bow",
+        "description":"Clog shoe decoration",
+        "price":"29'000₮"
+    },{
+        "id":3,
+        "name":"GRL PWR PIN BACKER 5 PACK",
+        "description":"Clog shoe decoration",
+        "price":"59'000₮"
+    },{
+        "id":4,
+        "name":"Shine Like A Diamond 5 Pack",
+        "description":"Clog shoe decoration",
+        "price":"79'000₮"
+    },{
+        "id":5,
+        "name":"Para Rain Leg Cover",
+        "description":"Rain protection /PARA/",
+        "price":"101'400₮"
+    },{
+        "id":6,
+        "name":"Punk Star Chain",
+        "description":"Clog shoe decoration",
+        "price":"29'000₮"
+    },{
+        "id":7,
+        "name":"Beaded Ice Cream Cone",
+        "description":"Clog shoe decoration",
+        "price":"19'000₮"
+    },{
+        "id":8,
+        "name":"Mini 3D Mega Crush",
+        "description":"Clog shoe decoration",
+        "price":"29'000₮"
+    },{
+        "id":9,
+        "name":"Elevated Spider and Web",
+        "description":"Clog shoe decoration",
+        "price":"29'000₮"
+    },{
+        "id":10,
+        "name":"Pride Love 5 Pack",
+        "description":"Clog shoe decoration",
+        "price":"59'000₮"
+    }
+]
