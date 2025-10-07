@@ -19,7 +19,20 @@ export default function Home() {
       <h1>RESTFUL API</h1>
       <div>
         {data.map((item, index) => (
-          <li key={index}>{JSON.stringify(item)}</li>
+          <div
+              key={item.name}
+              className="w-full h-[120px] rounded-lg border border-white mt-4 shadow-md hover:scale-105 hover:shadow-lg hover:shadow-purple-100 duration-300 flex items-center justify-center flex-col bg-gray-800"
+            >
+              <p className="text-xl text-white font-bold text-opacity-80 pl-2">
+                ID: {item.id}
+              </p>
+              <p className="text-white text-sm text-opacity-80 pl-2">
+                {item.data}
+              </p>
+              <p className="text-white text-sm text-opacity-80 pl-2">
+                {item.capacity}
+              </p>
+            </div>
         ))}
       </div>
     </div>
